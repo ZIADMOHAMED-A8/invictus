@@ -1,0 +1,126 @@
+.form_section {
+    padding: 3rem 2rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form_section h2 {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #2c3e50;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+input {
+    padding: 0.875rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+input.error {
+    border-color: #e74c3c;
+}
+
+input.success {
+    border-color: #2ecc71;
+}
+
+.error_message {
+    color: #e74c3c;
+    font-size: 0.875rem;
+    display: none;
+    margin-top: 0.25rem;
+}
+
+.error_message.show {
+    display: block;
+}
+
+button {
+    padding: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:focus {
+    outline: 3px solid #667eea;
+    outline-offset: 2px;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.success_message {
+    background: #d4edda;
+    color: #155724;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+    display: none;
+    border: 1px solid #c3e6cb;
+}
+
+.success_message.show {
+    display: block;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .hero {
+        flex-direction: row;
+        justify-content: center;
+        padding: 4rem 2rem;
+    }
+
+    .hero_content {
+        text-align: left;
+    }
+
+    nav ul {
+        justify-content: flex-start;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        padding: 5rem 2rem;
+    }
+}
